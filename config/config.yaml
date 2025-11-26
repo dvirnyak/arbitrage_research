@@ -1,0 +1,31 @@
+system:
+  log_level: INFO
+  mode: BACKTEST  # or LIVE
+
+exchanges:
+  binance:
+    enabled: true
+    api_key: "${BINANCE_API_KEY}"
+    secret: "${BINANCE_SECRET}"
+  
+  moex:
+    enabled: true
+    provider: "tinkoff"
+    token: "${TINKOFF_TOKEN}"
+    sandbox: true
+    
+  us_stock:
+    enabled: true
+    provider: "twelvedata"
+    key: "${TWELVE_DATA_KEY}"
+
+universe:
+  update_interval_minutes: 60
+  min_volume_usdt: 1000000
+  quote_currencies: ["USDT", "USDC", "RUB", "USD"]
+
+strategies:
+  cash_and_carry:
+    enabled: true
+    min_spread_pct: 0.5
+    funding_rate_threshold: 0.01

@@ -1,0 +1,3 @@
+,strategy_name,timestamp,asset,action,roi_estimate,meta
+0,CashAndCarry,1764076585.7467709,WLFI/USDT,BUY_SPOT_SELL_FUTURE,0.5813953488372098,"{'spot_price': 0.258, 'future_price': 0.2595, 'spot_ts': 1756735200.0, 'fut_ts': 1756735200.0}"
+1,CashAndCarry,1764076585.86872,BANANAS31/USDT,BUY_SPOT_SELL_FUTURE,4.482758620689667,"{'spot_price': 0.0029, 'future_price': 0.00303, 'spot_ts': 1760130000.0, 'fut_ts': 1760130000.0}"

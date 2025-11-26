@@ -1,0 +1,24 @@
+# Dynamic Universe Selection
+update_interval_minutes: 60
+
+filters:
+  - type: min_daily_volume
+    value: 100000  # Lowered to $100k to catch more assets
+    currency: USDT
+  
+  - type: quote_currencies
+    allowed: ["USDT", "USD"]
+  
+  - type: exclude_tags
+    tags: ["ETF", "LEVERAGED_TOKEN"] 
+
+strategies:
+  cash_and_carry:
+    match_futures: true 
+    # Specific assets we DEFINITELY want to track
+    whitelist:
+      - "BTC/USDT"
+      - "ETH/USDT"
+      - "SOL/USDT"
+      - "AAPL" # US Stock
+      - "TSLA" # US Stock
