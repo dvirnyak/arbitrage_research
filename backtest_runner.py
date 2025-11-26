@@ -72,8 +72,9 @@ async def run_backtest():
     # Save Results
     if signals:
         res = pd.DataFrame([s.__dict__ for s in signals])
-        res.to_csv("backtest_results.csv")
-        print("Results saved to backtest_results.csv")
+        os.makedirs("results", exist_ok=True)
+        res.to_csv("results/backtest_results.csv")
+        print("Results saved to results/backtest_results.csv")
         print(res['strategy_name'].value_counts())
 
 if __name__ == "__main__":

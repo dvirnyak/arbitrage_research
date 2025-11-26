@@ -25,8 +25,8 @@ async def fetch_tqbr_figis():
         # Sort by something? We don't have volume here, but we can prioritize known liquid ones
         # Or just save them all to a CSV for reference
         df = pd.DataFrame(tqbr_shares)
-        df.to_csv("moex_figi_map.csv", index=False)
-        print("Saved to moex_figi_map.csv")
+        df.to_csv("data/moex_figi_map.csv", index=False)
+        print("Saved to data/moex_figi_map.csv")
         
         # Print top liquid ones if present
         targets = ["SBER", "GAZP", "LKOH", "YNDX", "ROSN", "NVTK", "GMKN", "VTBR", "TATN", "SNGS", "MTSS", "ALRS", "CHMF", "NLMK", "MAGN", "MOEX", "PLZL", "POLY", "PHOR", "RUAL"]
